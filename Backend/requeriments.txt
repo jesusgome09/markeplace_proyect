@@ -1,0 +1,26 @@
+Lo que se supone que esta haciendo es un marketplace
+
+
+http://127.0.0.1:8000/docs
+http://127.0.0.1:8000/redoc
+
+pip install fastapi uvicorn sqlalchemy pydantic[email] python-multipart
+
+uvicorn main:app --reload
+
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+python-multipart
+
+
+.
+marketplace-backend/
+│
+├── main.py                # Punto de entrada
+├── models.py              # Modelos de la base de datos
+├── schemas.py             # Esquemas Pydantic (validación de datos)
+├── database.py            # Conexión a la base de datos
+├── crud.py                # Funciones para interactuar con la DB
+└── requirements.txt       # Lista de dependencias
